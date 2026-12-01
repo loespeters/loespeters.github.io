@@ -13,4 +13,4 @@ PhD candidate in the Intelligent and Autonomous Systems group at [Centrum Wiskun
 
 My research focuses on **automated negotiation**; I am interested in figuring out how agents can effectively negotiate with each other. In particular, my current focus is on privacy in negotiation: how to reveal little information about your own preferences, while obtaining a good deal in the negotiation.
 
-See my [publications](/publications) or [get in touch](/contact). :)
+See my [publications](/publications) or [get in touch](/contact).
